@@ -3,7 +3,7 @@
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.02077)
 [![Project Page](https://img.shields.io/badge/Project-Page-1f6feb?logo=googlechrome&logoColor=white)](https://lexie-yu.github.io/LeanWAM_project_page/)
-[![Checkpoints](https://img.shields.io/badge/Checkpoints-Hugging%20Face-ffd21e?logo=huggingface&logoColor=black)](https://huggingface.co/roseannelexie/LeanWAM)
+[![Checkpoints](https://img.shields.io/badge/Checkpoints-Hugging%20Face-ffd21e?logo=huggingface)](https://huggingface.co/roseannelexie/LeanWAM)
 
 
 https://github.com/user-attachments/assets/d31363af-80e4-4af9-beac-9b4e1db8af52
@@ -11,9 +11,12 @@ https://github.com/user-attachments/assets/d31363af-80e4-4af9-beac-9b4e1db8af52
 
 > **LeanWAM: Lean Imagination for Efficient World Action Model Training**
 > <br>
-> [Ruonan Yu](https://scholar.google.com/citations?user=UHP95egAAAAJ&hl=en)<sup>1</sup>, Junyi Hu<sup>2</sup>, [Zigeng Chen](https://czg1225.github.io/chenzigeng99/)<sup>1</sup>, [Zhenxiong Tan](https://scholar.google.com/citations?user=HP9Be6UAAAAJ&hl=en)<sup>1</sup>, Heshuai Li<sup>2</sup>, [Weihao Yu](https://weihaoyu.com/)<sup>2</sup>, [Songhua Liu](https://huage001.github.io/)<sup>3*</sup>, [Xinchao Wang](https://sites.google.com/site/sitexinchaowang/)<sup>1*</sup>
+> [Ruonan Yu](https://scholar.google.com/citations?user=UHP95egAAAAJ&hl=en)<sup>1</sup>, Junyi Hu<sup>2</sup>, [Zigeng Chen](https://czg1225.github.io/chenzigeng99/)<sup>1</sup>, [Zhenxiong Tan](https://scholar.google.com/citations?user=HP9Be6UAAAAJ&hl=en)<sup>1</sup>, Heshuai Li<sup>2</sup>, 
+> <br>
+> [Weihao Yu](https://weihaoyu.com/)<sup>2</sup>, [Songhua Liu](https://huage001.github.io/)<sup>3*</sup>, [Xinchao Wang](https://sites.google.com/site/sitexinchaowang/)<sup>1*</sup>
 > <br>
 > <sup>1</sup>[xML Lab](https://sites.google.com/view/xml-nus), National University of Singapore; <sup>2</sup>Peking University; <sup>3</sup>Shanghai Jiao Tong University
+> <br>
 ><sup>*</sup>Corresponding authors
 > <br>
 
