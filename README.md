@@ -179,7 +179,19 @@ python experiments/libero/run_libero_manager.py \
   MULTIRUN.num_gpus=8
 ```
 
-**RoboTwin 2.0.** The evaluation code is in `third_party/RoboTwin`. Follow the official [RoboTwin](https://github.com/RoboTwin-Platform/RoboTwin) instructions to install the environment and download the assets, then link the policy:
+**RoboTwin 2.0.** The evaluation code is in `third_party/RoboTwin`. Follow the official [RoboTwin](https://github.com/RoboTwin-Platform/RoboTwin) instructions to install the simulator environment and download the assets; `task_config/` and the asset download script are not included in `third_party/RoboTwin` and should be taken from the official repository at the commit given in `third_party/RoboTwin/README.vendor.md`. Our results were obtained with the versions below. The simulator version matters for reproducing them, so keep `sapien==3.0.0b1` in particular.
+
+| Package | Version |
+| --- | --- |
+| **sapien** | **3.0.0b1** |
+| mplib | 0.2.1 |
+| CuRobo | v0.7.5 |
+| open3d / toppra / warp-lang | 0.19.0 / 0.6.8 / 1.12.1 |
+| numpy | 1.26.4 |
+| torch / torchvision | 2.7.1+cu128 / 0.22.1 |
+| Python | 3.10 |
+
+Then link the policy:
 
 ```bash
 ln -sfn "$(pwd)/experiments/robotwin/fastwam_policy" "$(pwd)/third_party/RoboTwin/policy/fastwam_policy"
