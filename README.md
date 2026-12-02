@@ -1,9 +1,11 @@
-# 🚀 LeanWAM: Lean Imagination for Efficient World Action Model Training
+<h1 align="center">🚀 LeanWAM: Lean Imagination for Efficient World Action Model Training</h1>
 
 
-[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.02077)
-[![Project Page](https://img.shields.io/badge/Project-Page-1f6feb?logo=googlechrome&logoColor=white)](https://lexie-yu.github.io/LeanWAM_project_page/)
-[![Checkpoints](https://img.shields.io/badge/Checkpoints-Hugging%20Face-ffd21e?logo=huggingface)](https://huggingface.co/roseannelexie/LeanWAM)
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.02077"><img src="https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&logoColor=white" alt="Paper"></a>
+  <a href="https://lexie-yu.github.io/LeanWAM_project_page/"><img src="https://img.shields.io/badge/Project-Page-1f6feb?logo=googlechrome&logoColor=white" alt="Project Page"></a>
+  <a href="https://huggingface.co/roseannelexie/LeanWAM"><img src="https://img.shields.io/badge/Checkpoints-Hugging%20Face-ffd21e?logo=huggingface" alt="Checkpoints"></a>
+</p>
 
 
 https://github.com/user-attachments/assets/d31363af-80e4-4af9-beac-9b4e1db8af52
