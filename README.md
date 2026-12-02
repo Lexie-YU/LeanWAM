@@ -1,12 +1,12 @@
 # 🚀 LeanWAM: Lean Imagination for Efficient World Action Model Training
 
 
-[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&logoColor=white)](<ARXIV_URL>)
-[![Project Page](https://img.shields.io/badge/Project-Page-1f6feb?logo=googlechrome&logoColor=white)](<PROJECT_PAGE_URL>)
+[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.02077)
+[![Project Page](https://img.shields.io/badge/Project-Page-1f6feb?logo=googlechrome&logoColor=white)](https://lexie-yu.github.io/LeanWAM_project_page/)
 [![Checkpoints](https://img.shields.io/badge/Checkpoints-Hugging%20Face-ffd21e?logo=huggingface&logoColor=black)](https://huggingface.co/roseannelexie/LeanWAM)
 
 
-<DEMO_VIDEO>
+https://github.com/user-attachments/assets/d31363af-80e4-4af9-beac-9b4e1db8af52
 
 
 > **LeanWAM: Lean Imagination for Efficient World Action Model Training**
@@ -18,7 +18,7 @@
 > <br>
 
 
-LeanWAM reduces the training cost of World Action Models (WAMs) with **sparse depth routing**: the future-frame tokens are updated only in a few backbone layers and are carried unchanged through the others, while the observation tokens and the action tokens pass through all layers. No parameters are added, the training objective is unchanged, and the same route is used at training and at inference.
+World action models typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although WAMs differ in how predicted futures are used at inference, future visual prediction remains a common training objective that encourages the model to learn how the scene may evolve from the current observation. We argue that, since scene evolution is inferred from the current observation and the observation stream is already updated throughout the video backbone to support action prediction, future tokens can leverage its progressively refined representations through attention to predict future frames without being updated at every layer. However, existing WAMs largely inherit full-depth future-token processing from pretrained video generators, incurring substantial training cost. Building on this insight, we introduce LeanWAM, an efficient imagination framework that employs boundary-anchored sparse depth routing to enable asymmetric computation within a shared backbone. LeanWAM preserves the original video prediction objective and supervision while substantially reducing training cost. Experiments across three action-future coupling schemes, including joint prediction, inverse-dynamics modeling, and representation-only designs, on LIBERO, RoboTwin 2.0, and real-world robotic manipulation tasks show that LeanWAM can reduce the computational cost of training by up to 2.04x while improving task success.
 
 <p align="center">
   <img src="figures/method.png" width="100%" alt="Full-depth WAM compared with LeanWAM sparse depth routing">
@@ -268,5 +268,13 @@ This repository is built on [Fast-WAM](https://github.com/yuantianyuan01/FastWAM
 ## Citation
 
 ```bibtex
-<BIBTEX>
+@misc{yu2026leanwamleanimaginationefficient,
+      title={LeanWAM: Lean Imagination for Efficient World Action Model Training}, 
+      author={Ruonan Yu and Junyi Hu and Zigeng Chen and Zhenxiong Tan and Heshuai Li and Weihao Yu and Songhua Liu and Xinchao Wang},
+      year={2026},
+      eprint={2612.02077},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.02077}, 
+}
 ```
